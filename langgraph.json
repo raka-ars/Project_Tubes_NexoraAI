@@ -1,0 +1,8 @@
+{
+  "dependencies": ["./"],
+  "graphs": {
+    "umkm_forecast": "./src/graph.py:graf_umkm",
+    "umkm_batch": "./src/graph.py:graf_semua_umkm"
+  },
+  "env": ".env"
+}
